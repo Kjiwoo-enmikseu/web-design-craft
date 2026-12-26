@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回声 014 — 苏州河至外滩，四种正在变小的声音</title>
+<meta name="description" content="录下苏州河闸口到外滩钟楼之间正在变小的四种声音，压成 180 克黑胶。不降噪，不修音。">
+<style>
+/* 母题：一张被放大的黑胶唱片。全页除唱片、四个字、一句话、四行声纹数据外，别无他物。 */
+:root{
+  --ink:#0A0E17;
+  --paper:#F0ECE3;
+  --signal:#FF3B1F;
+  --dim:#7E8898;
+  --line:rgba(240,236,227,.16);
+  --display:"Arial Black","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --body:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--signal);color:var(--ink)}
+h1,h2,p{margin:0}
+a{color:inherit}
+
+.stage{
+  position:relative;
+  min-height:100svh;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:clamp(64px,12vh,140px) clamp(22px,5vw,80px) clamp(48px,8vh,96px);
+}
+.disc-wrap{
+  position:absolute;
+  right:-18vh;top:50%;
+  width:98vh;height:98vh;
+  transform:translateY(-50%);
+  pointer-events:none;
+}
+.disc{width:100%;height:100%;display:block;transform-origin:50% 50%;will-change:transform}
+.title{
+  position:relative;z-index:2;
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(7rem,22vw,21rem);
+  line-height:.8;letter-spacing:-.06em;
+  margin-left:-.05em;
+}
+.title span{display:block}
+.title span:last-child{margin-left:.44em}
+.lede{
+  position:relative;z-index:2;
+  max-width:26ch;
+  font-size:clamp(14px,1.2vw,17px);
+  line-height:1.85;
+}
+
+.tracks{padding:0 clamp(22px,5vw,80px) clamp(72px,12vh,160px)}
+.track{
+  display:grid;
+  grid-template-columns:72px minmax(160px,1.7fr) minmax(150px,1fr) 76px;
+  gap:clamp(16px,3vw,48px);
+  align-items:center;
+  padding:24px 0;
+  border-top:1px solid var(--line);
+}
+.track:last-child{border-bottom:1px solid var(--line)}
+.track__no{font-family:var(--mono);font-size:13px;color:var(--dim)}
+.track__wave{width:100%;height:54px;display:block;overflow:visible}
+.track__wave line{stroke:var(--dim);stroke-width:1.4}
+.track:hover .track__wave line{stroke:var(--signal)}
+.track:hover .track__no{color:var(--signal)}
+.track__place{font-size:14px;line-height:1.6}
+.track__place small{display:block;font-family:var(--mono);font-size:10px;color:var(--dim);letter-spacing:.04em}
+.track__len{font-family:var(--mono);font-size:12px;text-align:right;color:var(--dim)}
+
+.foot{
+  padding:0 clamp(22px,5vw,80px) clamp(40px,7vh,80px);
+  font-family:var(--mono);font-size:12px;color:var(--dim);
+}
+.foot a{color:var(--paper);border-bottom:1px solid var(--signal);padding-bottom:2px}
+.foot a:hover{color:var(--signal)}
+
+@media(max-width:900px){
+  .disc-wrap{right:-44vw;top:44%;width:114vw;height:114vw}
+  .title{font-size:clamp(5.5rem,24vw,11rem)}
+  .track{grid-template-columns:52px 1fr 72px}
+  .track__wave{grid-column:1/-1;grid-row:2;height:40px}
+  .track__place{grid-column:2}
+  .track__len{grid-column:3}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<main>
+<section class="stage">
+  <div class="disc-wrap" aria-hidden="true">
+    <svg class="disc" id="disc" viewBox="0 0 1000 1000">
+      <defs><clipPath id="discClip"><circle cx="500" cy="500" r="492"/></clipPath></defs>
+      <circle cx="500" cy="500" r="492" fill="#0D121D" stroke="#2A3242" stroke-width="1"/>
+      <g id="grooves" clip-path="url(#discClip)"></g>
+      <circle cx="500" cy="500" r="452" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
+      <circle cx="500" cy="500" r="376" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
+      <circle cx="500" cy="500" r="290" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
+      <circle cx="500" cy="500" r="214" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
+      <!-- 中心标签：编号、名称、录制路段、转速，都是真实信息 -->
+      <circle cx="500" cy="500" r="154" fill="#FF3B1F"/>
+      <circle cx="500" cy="500" r="7" fill="#0A0E17"/>
+      <text x="500" y="442" text-anchor="middle" fill="#0A0E17" font-family="Arial Black,sans-serif" font-size="94" letter-spacing="-4">014</text>
+      <line x1="408" y1="466" x2="592" y2="466" stroke="#0A0E17" stroke-width="3"/>
+      <text x="500" y="512" text-anchor="middle" fill="#0A0E17" font-family="Consolas,monospace" font-size="18" letter-spacing="4">回声</text>
+      <text x="500" y="556" text-anchor="middle" fill="#0A0E17" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">苏州河 — 外滩</text>
+      <text x="500" y="592" text-anchor="middle" fill="#0A0E17" font-family="Consolas,monospace" font-size="12" letter-spacing="2">33⅓ RPM · 180g</text>
+    </svg>
+  </div>
+  <h1 class="title"><span>回</span><span>声</span></h1>
+  <p class="lede">录下苏州河闸口到外滩钟楼之间正在变小的四种声音，压成 180 克黑胶。不降噪，不修音。</p>
+</section>
+
+<section class="tracks" aria-label="四条音轨">
+  <div id="trackList"></div>
+</section>
+</main>
+
+<footer class="foot">采样与预订 <a href="mailto:echo@example.com">echo@example.com</a></footer>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const g = document.getElementById('grooves');
+  // 沟槽间距按音轨段落变化，空白带对应 A1/A2/B1/B2 分界
+  for (let r = 162; r < 488; r += 2.6) {
+    if ([214, 290, 376, 452].some(b => Math.abs(r - b) < 8)) continue;
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', 500); c.setAttribute('cy', 500);
+    c.setAttribute('r', r.toFixed(1));
+    c.setAttribute('fill', 'none');
+    c.setAttribute('stroke', '#F0ECE3');
+    c.setAttribute('stroke-opacity', (r % 13 < 2.6 ? 0.20 : 0.09).toFixed(2));
+    c.setAttribute('stroke-width', '0.8');
+    g.appendChild(c);
+  }
+  // 四条真实采样点的声纹，振幅由固定种子决定
+  const tracks = [
+    {no:'A1', place:'苏州河闸口', meta:'62 Hz · 水流与闸门共振', len:'04:12', seed:11},
+    {no:'A2', place:'外滩钟楼',   meta:'118 Hz · 整点报时余振',  len:'05:08', seed:23},
+    {no:'B1', place:'旧厂房楼梯', meta:'340 Hz · 脚步与回声',    len:'04:36', seed:37},
+    {no:'B2', place:'夜班电车',   meta:'880 Hz · 轨道摩擦',      len:'04:50', seed:53}
+  ];
+  const list = document.getElementById('trackList');
+  for (const t of tracks) {
+    let lines = '';
+    for (let i = 0; i < 64; i++) {
+      const x = 4 + i * 7;
+      const n = Math.sin(i * 0.73 + t.seed) * Math.cos(i * 0.21 + t.seed * 0.4);
+      const amp = 3 + Math.abs(n) * (16 + (i % 9));
+      lines += `<line x1="${x}" y1="${(27 - amp).toFixed(1)}" x2="${x}" y2="${(27 + amp).toFixed(1)}"/>`;
+    }
+    const row = document.createElement('div');
+    row.className = 'track';
+    row.innerHTML = `<span class="track__no">${t.no}</span>
+      <svg class="track__wave" viewBox="0 0 452 54" preserveAspectRatio="none" aria-hidden="true">${lines}</svg>
+      <div class="track__place">${t.place}<small>${t.meta}</small></div>
+      <span class="track__len">${t.len}</span>`;
+    list.appendChild(row);
+  }
+  // 唯一动效：滚动驱动唱片转动，与母题同构
+  const disc = document.getElementById('disc');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let ticking = false;
+  addEventListener('scroll', () => {
+    if (reduce || ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      disc.style.transform = `rotate(${(scrollY * 0.055).toFixed(2)}deg)`;
+      ticking = false;
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
