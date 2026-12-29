@@ -6,7 +6,7 @@
 <title>回声 014 — 苏州河至外滩，四种正在变小的声音</title>
 <meta name="description" content="录下苏州河闸口到外滩钟楼之间正在变小的四种声音，压成 180 克黑胶。不降噪，不修音。">
 <style>
-/* 母题：一张被放大的黑胶唱片。全页除唱片、四个字、一句话、四行声纹数据外，别无他物。 */
+/* 母题：一张被放大的黑胶唱片。全页除唱片、四个字、一句话、四行示例声纹数据外，别无他物。 */
 :root{
   --ink:#0A0E17;
   --paper:#F0ECE3;
@@ -108,7 +108,7 @@ a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
       <circle cx="500" cy="500" r="376" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
       <circle cx="500" cy="500" r="290" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
       <circle cx="500" cy="500" r="214" fill="none" stroke="#F0ECE3" stroke-opacity=".22" stroke-width="1.5"/>
-      <!-- 中心标签：编号、名称、录制路段、转速，都是真实信息 -->
+      <!-- 中心标签：编号、名称、录制路段、转速，均为示意信息 -->
       <circle cx="500" cy="500" r="154" fill="#FF3B1F"/>
       <circle cx="500" cy="500" r="7" fill="#0A0E17"/>
       <text x="500" y="442" text-anchor="middle" fill="#0A0E17" font-family="Arial Black,sans-serif" font-size="94" letter-spacing="-4">014</text>
@@ -145,7 +145,7 @@ a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
     c.setAttribute('stroke-width', '0.8');
     g.appendChild(c);
   }
-  // 四条真实采样点的声纹，振幅由固定种子决定
+  // 四条示例音轨的示意声纹，波形由固定种子生成，不代表真实录音
   const tracks = [
     {no:'A1', place:'苏州河闸口', meta:'62 Hz · 水流与闸门共振', len:'04:12', seed:11},
     {no:'A2', place:'外滩钟楼',   meta:'118 Hz · 整点报时余振',  len:'05:08', seed:23},
