@@ -1,7 +1,8 @@
 ---
 name: web-design-craft
 description: 顶尖审美网页设计与「去 AI 味」工艺指南，以 2022–2026 真实获奖作品为参照，采用减法与母题驱动而非模板拼装。当需要设计、生成或改版任何网页、落地页、官网、作品集、活动页、后台界面、H5 或 React/Vue/HTML 前端页面，或用户提到「去 AI 味」「不要模板感」「东西太多」「设计感」「高级感」「顶尖设计」「像 Obys / Awwwards 作品」时使用。
-agent_created: true
+metadata:
+  agent_created: true
 ---
 
 # Web Design Craft · 减法与母题驱动
