@@ -16,7 +16,7 @@ AI 味的头号来源不是做得不好，而是放得太多：意义不明的�
 
 ## 示范
 
-直接用浏览器打开 `assets/showcase-echo.html`：一张唱片、两个字、一句话、四行示例声纹数据、一个邮箱。其余元素全部删除。
+直接用浏览器打开 `assets/showcase-echo.html`（或在线看：<https://kjiwoo-enmikseu.github.io/web-design-craft/>）：一张唱片、两个字、一句话、四行示例声纹数据、一个邮箱。其余元素全部删除。
 
 ## 许可
 
